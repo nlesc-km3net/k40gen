@@ -4,14 +4,14 @@
 
 ![km3net_muon]
 
-KM3NeT is an underwater research facility that houses two large
+KM3NeT is an underwater research facility that comprises two large
 neutrino telescopes: ORCA and ARCA. The ORCA telescope consists of a
 number of strings (MOD) of optical modules (DOM) attached to the floor
 of the Mediterranean Sea off the coast of Toulon in France.
 
 The optical modules each contain 31 photomultiplier tubes (PMTs) that
-detect light emitted by muons and electrons that traverse water inside
-the detector. Some of these muons and electrons are created by
+detect light emitted by muons and electrons that traverse the water
+inside the detector. Some of these muons and electrons are created by
 interactions of neutrinos with the water or sea floor. These are the
 muons and electrons that KM3NeT aims to detect and whose trajectory
 and energy it aims to reconstruct.
@@ -26,11 +26,11 @@ k40gen package also houses this challenge.
 
 ### Challenge
 
-The C++17 code for this challenge is available on the GSoC\_2019
+The C++ code for this challenge is available on the "challenge"
 branch of the k40gen repository. It consists of a [skeleton][] file
 containing `main` that needs to be completed. The file can be found in
 the "challenge" subdirectory at the top of this repository. Please
-stick to C++17 (or an earlier standard) to implement this challenge.
+stick to C++20 (or an earlier standard) to implement this challenge.
 
 #### Part 1
 
@@ -59,7 +59,8 @@ for this challenge.
 The second part of the challenge aims to randomly select a range of
 hits to be used for part 3. It is suggested to use a flat distribution
 to select the first hits, and a normal distribution with a mean of 20
-and a width of 5 to select the number of additional hits.
+and a width of 5 to select a number of additional hits around the
+first hit.
 
 #### Part 3
 
@@ -79,7 +80,7 @@ system.
 
 It is suggested to implement two functions that do the work of the
 rotation, first to obtain the parameters of the rotation from the
-angles &theta; and &phi;, and another to apply the rotation to the
+angles &theta; and &phi; , and another to apply the rotation to the
 direction of the PMTs selected in part 2.
 
 ### Testing
@@ -98,7 +99,7 @@ use with a vectorized implementation is also welcome.
 
 ### Notes and Dependencies
 
-The k40gen package is implemented in C++17 and uses a combination of
+The k40gen package is implemented in C++ and uses a combination of
 CMake for the C++ part, and distutils for the Python part as its build
 system.
 
@@ -108,14 +109,14 @@ is suggested to use a direct CMake build instead of using the included
 be disabled by passing `-DENABLE_PYTHON=FALSE` to cmake when configuring.
 
 #### C++17
-The package requires a C++17-compliant compiler and standard library
+The package requires a C++17-capable compiler and standard library
 to build it.
 
 #### Range V3
 The [skeleton][] provided for this challenge uses the RangeV3 library —
 [https://github.com/ericniebler/range-v3](https://github.com/ericniebler/range-v3)
 — to sort the generated `PMT_IDs` according to their timestamp. It is
-assumed to be installed on the build system. If not, it can be
+assumed to be installed on the system. If not, it can be
 installed separately, but the CMake files would have to be updated to
 properly include it.
 
@@ -133,11 +134,9 @@ the k40gen repository.
 
 ### Questions and Contact
 
-Please address questions by mail to the mentors:
+Please address questions by mail to:
 
 - [Roel Aaij](mailto:roel.aaij@nikhef.nl)
-- [Ronald Bruijn](mailto:rbruijn@nikhef.nl)
-- [Maarten de Jong](mailto:m.de.jong@nikhef.nl)
 
 Best of luck!
 
