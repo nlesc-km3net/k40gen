@@ -129,7 +129,7 @@ downloaded and built by CMake if not available on the system.
 ### Submitting
 
 Please submit your completed challenge by mail to the mentors as a
-tarball of relevant files or a single patch to the GSOC\_2019 branch of
+tarball of relevant files or a single patch to the challenge branch of
 the k40gen repository.
 
 ### Questions and Contact
